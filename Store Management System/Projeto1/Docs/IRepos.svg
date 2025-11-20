@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="170px" preserveAspectRatio="none" style="width:490px;height:170px;background:#FFFFFF;" version="1.1" viewBox="0 0 490 170" width="490px" zoomAndPan="magnify"><defs/><g><!--MD5=[3d9f6f3197c92503d178855e4cb6ef85]
+class MongoRepository--><g id="elem_MongoRepository"><rect codeLine="7" fill="#F1F1F1" height="48" id="MongoRepository" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="143" x="7" y="7"/><ellipse cx="22" cy="23" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1.0;"/><path d="M24,19.5 Q24.2031,19 24.4375,18.75 Q24.6719,18.5 24.9375,18.5 Q25.4063,18.5 25.7031,18.7813 Q26,19.0625 26,19.7188 L26,21.2813 Q26,21.9375 25.7188,22.2188 Q25.4375,22.5 25,22.5 Q24.6094,22.5 24.3594,22.3281 Q24.1094,22.1563 24,21.7031 Q23.9531,21.3906 23.7813,21.2188 Q23.4688,20.8906 22.9063,20.7031 Q22.3438,20.5 21.7813,20.5 Q21.0781,20.5 20.4844,20.7813 Q19.9063,21.0625 19.4531,21.6875 Q19,22.3125 19,23.1719 L19,24.0938 Q19,25.125 19.8438,25.8125 Q20.6875,26.5 22.1875,26.5 Q23.0781,26.5 23.7031,26.2969 Q24.0625,26.1875 24.4688,25.8281 Q24.7344,25.625 24.875,25.5625 Q25.0156,25.5 25.1875,25.5 Q25.5156,25.5 25.75,25.7656 Q26,26.0156 26,26.375 Q26,26.7188 25.6563,27.125 Q25.1563,27.7188 24.3594,28.0469 Q23.3125,28.5 22.0313,28.5 Q20.5313,28.5 19.3281,27.9063 Q18.3594,27.4375 17.6719,26.4219 Q17,25.4063 17,24.2031 L17,23.1094 Q17,21.8594 17.5938,20.7656 Q18.2031,19.6719 19.25,19.0938 Q20.3125,18.5 21.5,18.5 Q22.2188,18.5 22.8438,18.75 Q23.4688,19 24,19.5 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="111" x="36" y="28.7285">MongoRepository</text><line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="149" y1="39" y2="39"/><line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="149" y1="47" y2="47"/></g><!--MD5=[dba577e83ef218fe88d82c4fda0ed8b4]
+class IRepository--><g id="elem_IRepository"><rect codeLine="14" fill="#F1F1F1" height="48" id="IRepository" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="104" x="202.5" y="115"/><ellipse cx="217.5" cy="131" fill="#B4A7E5" rx="11" ry="11" style="stroke:#181818;stroke-width:1.0;"/><path d="M218.5,128 L218.5,134 L220.5,134 L220.9844,134 L221.5,134.625 L221.5,135 L221.5,135.375 L220.9844,136 L220.5,136 L214.5,136 L214.0156,136 L213.5,135.375 L213.5,135 L213.5,134.625 L214.0156,134 L214.5,134 L216.5,134 L216.5,128 L214.5,128 L214.0156,128 L213.5,127.375 L213.5,127 L213.5,126.625 L214.0156,126 L214.5,126 L220.5,126 L220.9844,126 L221.5,126.625 L221.5,127 L221.5,127.375 L220.9844,128 L220.5,128 L218.5,128 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="72" x="231.5" y="136.7285">IRepository</text><line style="stroke:#181818;stroke-width:0.5;" x1="203.5" x2="305.5" y1="147" y2="147"/><line style="stroke:#181818;stroke-width:0.5;" x1="203.5" x2="305.5" y1="155" y2="155"/></g><!--MD5=[232d4bc8f78ee0c8f2760a3a93586e0b]
+class Neo4JRepository--><g id="elem_Neo4JRepository"><rect codeLine="9" fill="#F1F1F1" height="48" id="Neo4JRepository" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="139" x="185" y="7"/><ellipse cx="200" cy="23" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1.0;"/><path d="M202,19.5 Q202.2031,19 202.4375,18.75 Q202.6719,18.5 202.9375,18.5 Q203.4063,18.5 203.7031,18.7813 Q204,19.0625 204,19.7188 L204,21.2813 Q204,21.9375 203.7188,22.2188 Q203.4375,22.5 203,22.5 Q202.6094,22.5 202.3594,22.3281 Q202.1094,22.1563 202,21.7031 Q201.9531,21.3906 201.7813,21.2188 Q201.4688,20.8906 200.9063,20.7031 Q200.3438,20.5 199.7813,20.5 Q199.0781,20.5 198.4844,20.7813 Q197.9063,21.0625 197.4531,21.6875 Q197,22.3125 197,23.1719 L197,24.0938 Q197,25.125 197.8438,25.8125 Q198.6875,26.5 200.1875,26.5 Q201.0781,26.5 201.7031,26.2969 Q202.0625,26.1875 202.4688,25.8281 Q202.7344,25.625 202.875,25.5625 Q203.0156,25.5 203.1875,25.5 Q203.5156,25.5 203.75,25.7656 Q204,26.0156 204,26.375 Q204,26.7188 203.6563,27.125 Q203.1563,27.7188 202.3594,28.0469 Q201.3125,28.5 200.0313,28.5 Q198.5313,28.5 197.3281,27.9063 Q196.3594,27.4375 195.6719,26.4219 Q195,25.4063 195,24.2031 L195,23.1094 Q195,21.8594 195.5938,20.7656 Q196.2031,19.6719 197.25,19.0938 Q198.3125,18.5 199.5,18.5 Q200.2188,18.5 200.8438,18.75 Q201.4688,19 202,19.5 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="107" x="214" y="28.7285">Neo4JRepository</text><line style="stroke:#181818;stroke-width:0.5;" x1="186" x2="323" y1="39" y2="39"/><line style="stroke:#181818;stroke-width:0.5;" x1="186" x2="323" y1="47" y2="47"/></g><!--MD5=[5301509e5b784a50c1c4ce9967badd46]
+class JPARepository--><g id="elem_JPARepository"><rect codeLine="11" fill="#F1F1F1" height="48" id="JPARepository" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="124" x="359.5" y="7"/><ellipse cx="374.5" cy="23" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1.0;"/><path d="M376.5,19.5 Q376.7031,19 376.9375,18.75 Q377.1719,18.5 377.4375,18.5 Q377.9063,18.5 378.2031,18.7813 Q378.5,19.0625 378.5,19.7188 L378.5,21.2813 Q378.5,21.9375 378.2188,22.2188 Q377.9375,22.5 377.5,22.5 Q377.1094,22.5 376.8594,22.3281 Q376.6094,22.1563 376.5,21.7031 Q376.4531,21.3906 376.2813,21.2188 Q375.9688,20.8906 375.4063,20.7031 Q374.8438,20.5 374.2813,20.5 Q373.5781,20.5 372.9844,20.7813 Q372.4063,21.0625 371.9531,21.6875 Q371.5,22.3125 371.5,23.1719 L371.5,24.0938 Q371.5,25.125 372.3438,25.8125 Q373.1875,26.5 374.6875,26.5 Q375.5781,26.5 376.2031,26.2969 Q376.5625,26.1875 376.9688,25.8281 Q377.2344,25.625 377.375,25.5625 Q377.5156,25.5 377.6875,25.5 Q378.0156,25.5 378.25,25.7656 Q378.5,26.0156 378.5,26.375 Q378.5,26.7188 378.1563,27.125 Q377.6563,27.7188 376.8594,28.0469 Q375.8125,28.5 374.5313,28.5 Q373.0313,28.5 371.8281,27.9063 Q370.8594,27.4375 370.1719,26.4219 Q369.5,25.4063 369.5,24.2031 L369.5,23.1094 Q369.5,21.8594 370.0938,20.7656 Q370.7031,19.6719 371.75,19.0938 Q372.8125,18.5 374,18.5 Q374.7188,18.5 375.3438,18.75 Q375.9688,19 376.5,19.5 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="92" x="388.5" y="28.7285">JPARepository</text><line style="stroke:#181818;stroke-width:0.5;" x1="360.5" x2="482.5" y1="39" y2="39"/><line style="stroke:#181818;stroke-width:0.5;" x1="360.5" x2="482.5" y1="47" y2="47"/></g><!--MD5=[33beb2b3e501f9a8d5e3ff800c04794f]
+link MongoRepository to IRepository--><g id="link_MongoRepository_IRepository"><path codeLine="3" d="M116.69,55 C140.71,69.47 172.11,88.38 198.87,104.49 " fill="none" id="MongoRepository-to-IRepository" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="none" points="202.56,98.55,216.08,114.86,195.34,110.54,202.56,98.55" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[c0b60a09d4edfc5790fb486b19e74048]
+link Neo4JRepository to IRepository--><g id="link_Neo4JRepository_IRepository"><path codeLine="4" d="M254.5,55 C254.5,66.59 254.5,81.03 254.5,94.6 " fill="none" id="Neo4JRepository-to-IRepository" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="none" points="261.5,94.68,254.5,114.68,247.5,94.68,261.5,94.68" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[6001cb471310c3681afb7b7361bc03ff]
+link JPARepository to IRepository--><g id="link_JPARepository_IRepository"><path codeLine="5" d="M385.26,55 C362.69,69.33 333.25,88.02 308.02,104.03 " fill="none" id="JPARepository-to-IRepository" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="none" points="311.59,110.05,290.95,114.86,304.09,98.23,311.59,110.05" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[3529fa0cf006836b3f2a3084a885d42b]
+@startuml
+'https://plantuml.com/class-diagram
+
+MongoRepository - -|> IRepository
+Neo4JRepository - -|> IRepository
+JPARepository - -|> IRepository
+
+class MongoRepository {
+}
+class Neo4JRepository  {
+}
+class JPARepository  {
+}
+
+interface IRepository {
+}
+
+@enduml
+
+@startuml
+
+MongoRepository - -|> IRepository
+Neo4JRepository - -|> IRepository
+JPARepository - -|> IRepository
+
+class MongoRepository {
+}
+class Neo4JRepository  {
+}
+class JPARepository  {
+}
+
+interface IRepository {
+}
+
+@enduml
+
+PlantUML version 1.2022.4(Sat Apr 09 14:29:17 BST 2022)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: Cp1252
+Language: pt
+Country: PT
+--></g></svg>

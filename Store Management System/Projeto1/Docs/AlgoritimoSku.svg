@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="205px" preserveAspectRatio="none" style="width:461px;height:205px;background:#FFFFFF;" version="1.1" viewBox="0 0 461 205" width="461px" zoomAndPan="magnify"><defs/><g><!--MD5=[664c175afe540e1e6faa046403a3b23d]
+class GeneratorSku1--><g id="elem_GeneratorSku1"><rect codeLine="7" fill="#F1F1F1" height="65.6094" id="GeneratorSku1" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="206" x="7" y="7"/><ellipse cx="57.25" cy="23" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1.0;"/><path d="M59.25,19.5 Q59.4531,19 59.6875,18.75 Q59.9219,18.5 60.1875,18.5 Q60.6563,18.5 60.9531,18.7813 Q61.25,19.0625 61.25,19.7188 L61.25,21.2813 Q61.25,21.9375 60.9688,22.2188 Q60.6875,22.5 60.25,22.5 Q59.8594,22.5 59.6094,22.3281 Q59.3594,22.1563 59.25,21.7031 Q59.2031,21.3906 59.0313,21.2188 Q58.7188,20.8906 58.1563,20.7031 Q57.5938,20.5 57.0313,20.5 Q56.3281,20.5 55.7344,20.7813 Q55.1563,21.0625 54.7031,21.6875 Q54.25,22.3125 54.25,23.1719 L54.25,24.0938 Q54.25,25.125 55.0938,25.8125 Q55.9375,26.5 57.4375,26.5 Q58.3281,26.5 58.9531,26.2969 Q59.3125,26.1875 59.7188,25.8281 Q59.9844,25.625 60.125,25.5625 Q60.2656,25.5 60.4375,25.5 Q60.7656,25.5 61,25.7656 Q61.25,26.0156 61.25,26.375 Q61.25,26.7188 60.9063,27.125 Q60.4063,27.7188 59.6094,28.0469 Q58.5625,28.5 57.2813,28.5 Q55.7813,28.5 54.5781,27.9063 Q53.6094,27.4375 52.9219,26.4219 Q52.25,25.4063 52.25,24.2031 L52.25,23.1094 Q52.25,21.8594 52.8438,20.7656 Q53.4531,19.6719 54.5,19.0938 Q55.5625,18.5 56.75,18.5 Q57.4688,18.5 58.0938,18.75 Q58.7188,19 59.25,19.5 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="97" x="77.75" y="28.7285">GeneratorSku1</text><line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="212" y1="39" y2="39"/><line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="212" y1="47" y2="47"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="194" x="13" y="65.5332">CreateSKU(String designation)</text></g><!--MD5=[e58d37850a191bece7b5ee0ae01d6df2]
+class IGeneratorSKU--><g id="elem_IGeneratorSKU"><rect codeLine="14" fill="#F1F1F1" height="65.6094" id="IGeneratorSKU" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="206" x="127" y="133"/><ellipse cx="177.25" cy="149" fill="#B4A7E5" rx="11" ry="11" style="stroke:#181818;stroke-width:1.0;"/><path d="M178.25,146 L178.25,152 L180.25,152 L180.7344,152 L181.25,152.625 L181.25,153 L181.25,153.375 L180.7344,154 L180.25,154 L174.25,154 L173.7656,154 L173.25,153.375 L173.25,153 L173.25,152.625 L173.7656,152 L174.25,152 L176.25,152 L176.25,146 L174.25,146 L173.7656,146 L173.25,145.375 L173.25,145 L173.25,144.625 L173.7656,144 L174.25,144 L180.25,144 L180.7344,144 L181.25,144.625 L181.25,145 L181.25,145.375 L180.7344,146 L180.25,146 L178.25,146 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="97" x="197.75" y="154.7285">IGeneratorSKU</text><line style="stroke:#181818;stroke-width:0.5;" x1="128" x2="332" y1="165" y2="165"/><line style="stroke:#181818;stroke-width:0.5;" x1="128" x2="332" y1="173" y2="173"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="194" x="133" y="191.5332">CreateSKU(String designation)</text></g><!--MD5=[5343ebfa7d6be04114a37e4f82b8544f]
+class GeneratorSku2--><g id="elem_GeneratorSku2"><rect codeLine="10" fill="#F1F1F1" height="65.6094" id="GeneratorSku2" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="206" x="248" y="7"/><ellipse cx="298.25" cy="23" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1.0;"/><path d="M300.25,19.5 Q300.4531,19 300.6875,18.75 Q300.9219,18.5 301.1875,18.5 Q301.6563,18.5 301.9531,18.7813 Q302.25,19.0625 302.25,19.7188 L302.25,21.2813 Q302.25,21.9375 301.9688,22.2188 Q301.6875,22.5 301.25,22.5 Q300.8594,22.5 300.6094,22.3281 Q300.3594,22.1563 300.25,21.7031 Q300.2031,21.3906 300.0313,21.2188 Q299.7188,20.8906 299.1563,20.7031 Q298.5938,20.5 298.0313,20.5 Q297.3281,20.5 296.7344,20.7813 Q296.1563,21.0625 295.7031,21.6875 Q295.25,22.3125 295.25,23.1719 L295.25,24.0938 Q295.25,25.125 296.0938,25.8125 Q296.9375,26.5 298.4375,26.5 Q299.3281,26.5 299.9531,26.2969 Q300.3125,26.1875 300.7188,25.8281 Q300.9844,25.625 301.125,25.5625 Q301.2656,25.5 301.4375,25.5 Q301.7656,25.5 302,25.7656 Q302.25,26.0156 302.25,26.375 Q302.25,26.7188 301.9063,27.125 Q301.4063,27.7188 300.6094,28.0469 Q299.5625,28.5 298.2813,28.5 Q296.7813,28.5 295.5781,27.9063 Q294.6094,27.4375 293.9219,26.4219 Q293.25,25.4063 293.25,24.2031 L293.25,23.1094 Q293.25,21.8594 293.8438,20.7656 Q294.4531,19.6719 295.5,19.0938 Q296.5625,18.5 297.75,18.5 Q298.4688,18.5 299.0938,18.75 Q299.7188,19 300.25,19.5 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="97" x="318.75" y="28.7285">GeneratorSku2</text><line style="stroke:#181818;stroke-width:0.5;" x1="249" x2="453" y1="39" y2="39"/><line style="stroke:#181818;stroke-width:0.5;" x1="249" x2="453" y1="47" y2="47"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="194" x="254" y="65.5332">CreateSKU(String designation)</text></g><!--MD5=[ef35a1577eba735e858e12f855fe8ed4]
+link GeneratorSku1 to IGeneratorSKU--><g id="link_GeneratorSku1_IGeneratorSKU"><path codeLine="4" d="M141.22,73.26 C154.55,87.03 170.37,103.38 184.93,118.43 " fill="none" id="GeneratorSku1-to-IGeneratorSKU" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="none" points="190.06,113.67,198.94,132.91,180,123.4,190.06,113.67" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[77ac2dad2580b255273494e6d3e12773]
+link GeneratorSku2 to IGeneratorSKU--><g id="link_GeneratorSku2_IGeneratorSKU"><path codeLine="5" d="M319.52,73.26 C306.08,87.03 290.13,103.38 275.44,118.43 " fill="none" id="GeneratorSku2-to-IGeneratorSKU" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="none" points="280.3,123.48,261.32,132.91,270.28,113.7,280.3,123.48" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[0dfe7a9062091f3139c880039570fbe1]
+@startuml
+'https://plantuml.com/class-diagram
+
+
+GeneratorSku1 - -|> IGeneratorSKU
+GeneratorSku2 - -|> IGeneratorSKU
+
+class GeneratorSku1 {
+CreateSKU(String designation)
+}
+class GeneratorSku2 {
+CreateSKU(String designation)
+}
+
+interface IGeneratorSKU {
+CreateSKU(String designation)
+}
+
+@enduml
+
+@startuml
+
+
+GeneratorSku1 - -|> IGeneratorSKU
+GeneratorSku2 - -|> IGeneratorSKU
+
+class GeneratorSku1 {
+CreateSKU(String designation)
+}
+class GeneratorSku2 {
+CreateSKU(String designation)
+}
+
+interface IGeneratorSKU {
+CreateSKU(String designation)
+}
+
+@enduml
+
+PlantUML version 1.2022.4(Sat Apr 09 14:29:17 BST 2022)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: Cp1252
+Language: pt
+Country: PT
+--></g></svg>

@@ -1,0 +1,72 @@
+@startuml hello
+
+'-Title----------------------------------------------------------------------------------------------------------------
+
+title Accept um Produto
+
+'-Actors/Participants--------------------------------------------------------------------------------------------------
+
+actor "<b>Product Manager" as A
+participant "<b>:ProductRoute" as CR
+participant "<b>:ProductController" as CC
+participant "<b>:ProductService" as CS
+participant "<b>:ProductMapper" as CM
+participant "<b>productDTO\n<b>:ProductDTO" as PD
+participant "<b>reviewDTO\n<b>:ReviewDTO" as CD
+participant "<b>:ProductRepository" as PREP
+participant "<b>:UserRepository" as CREP
+participant "<b>product\n<b>:Product" as P
+participant "<b>:Producer" as PR
+participant "<b>:ObjectMapper" as OM
+
+
+'-Associations---------------------------------------------------------------------------------------------------------
+
+activate A
+
+A -> CR: HTTP request para aceitar produtos
+activate CR
+
+CR -> CC: get(req, res, next)
+activate CC
+
+CC -> CS : addAccept(sku, username)
+activate CS
+CS -> PREP : product = findBySku(sku)
+activate PREP
+deactivate PREP
+CS -> CREP : findUser(username)
+activate CREP
+deactivate CREP
+CS -> P : addPM(username)
+activate P
+deactivate P
+CS -> PREP : product = updateBySku(sku,product)
+activate PREP
+deactivate PREP
+
+
+alt [product.isPublished()]
+CS -> OM : message = writeValueAsString(product)
+activate OM
+deactivate OM
+CS -> PR : sendMessage(message)
+activate PR
+deactivate PR
+end
+
+
+CS -> CM : productDTO = toDTO(product)
+activate CM
+deactivate CM
+
+CS -> CC : productDTO
+deactivate CS
+CC -> CR: productDTO
+deactivate CC
+
+CR -> A: Aceita um produto e informa o utilizador do sucesso da operaçao
+deactivate CR
+'----------------------------------------------------------------------------------------------------------------------
+
+@enduml

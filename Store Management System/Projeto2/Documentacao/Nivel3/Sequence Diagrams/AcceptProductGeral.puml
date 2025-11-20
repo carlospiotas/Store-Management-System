@@ -1,0 +1,42 @@
+@startuml hello
+
+'-Title----------------------------------------------------------------------------------------------------------------
+
+title Accept um Produto
+
+'-Actors/Participants--------------------------------------------------------------------------------------------------
+
+actor "<b>Product Manager" as A
+participant "<b>:Products" as CR
+participant "<b>:Reviews" as R
+participant "<b>:Users" as U
+participant "<b>:RabbitMQ" as RM
+
+
+'-Associations---------------------------------------------------------------------------------------------------------
+
+activate A
+
+A -> CR: HTTP request para aceitar produtos
+activate CR
+CR -> CR : acceptProduct(product)
+
+alt isPublished()
+CR -> RM : publish(product_published,product)
+activate RM
+
+RM -> R : notify(product_published,product)
+activate R
+R -> R : saveProduct(product)
+deactivate R
+
+deactivate RM
+
+
+end
+
+CR -> A: Aceita um produto e informa o utilizador do sucesso da operaçao
+deactivate CR
+'----------------------------------------------------------------------------------------------------------------------
+
+@enduml

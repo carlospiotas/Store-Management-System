@@ -1,0 +1,27 @@
+version: '3'
+
+services:
+  web:
+    build: .
+    ports:
+      - "8080:8080"
+    networks:
+      - arqsoft
+    depends_on:
+      - neo4j
+
+  neo4j:
+    image: neo4j:4.0.7
+    container_name: neo4j
+    environment:
+      NEO4J_AUTH: neo4j/ACME1234
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    networks:
+      - neo4j_network
+networks:
+  arqsoft:
+    external: true
+  neo4j_network:
+      driver: bridge

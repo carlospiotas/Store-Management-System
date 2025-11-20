@@ -1,0 +1,81 @@
+package com.isep.acme.model;
+
+import java.time.LocalDate;
+
+public class ReviewDTO {
+
+    private String idReview;
+    private String reviewText;
+    private String publishingDate;
+    private String approvalStatus;
+    private String funFact;
+    private Double rating;
+    private Integer vote;
+
+    public ReviewDTO(String idReview, String reviewText, String publishingDate, String approvalStatus, String funFact, Double rating, Integer vote) {
+        this.idReview = idReview;
+        this.reviewText = reviewText;
+        this.publishingDate = publishingDate;
+        this.approvalStatus = approvalStatus;
+        this.funFact = funFact;
+        this.rating = rating;
+        this.vote = vote;
+    }
+
+    public void setIdReview( String idReview ) {
+        this.idReview = idReview;
+    }
+
+    public String getIdReview() {
+        return this.idReview;
+    }
+
+    public String getReviewText() {
+        return reviewText;
+    }
+
+    public void setReviewText(String reviewText) {
+        this.reviewText = reviewText;
+    }
+
+    public String getPublishingDate() {
+        return publishingDate;
+    }
+
+    public void setPublishingDate(String publishingDate) {
+        this.publishingDate = publishingDate;
+    }
+
+    public String getApprovalStatus() {
+        return approvalStatus;
+    }
+
+    public void setApprovalStatus(String approvalStatus) {
+        this.approvalStatus = approvalStatus;
+    }
+
+    public String getFunFact() {
+        return funFact;
+    }
+
+    public void setFunFact(String funFact) {
+        this.funFact = funFact;
+    }
+
+    public Double getRating() {
+        return rating;
+    }
+
+    public void setRating(Double rating) {
+        this.rating = rating;
+    }
+
+    public Integer getVote() {
+        return vote;
+    }
+
+    public void setVote(Integer vote) {
+        this.vote = vote;
+    }
+
+}

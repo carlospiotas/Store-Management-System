@@ -1,0 +1,19 @@
+@startuml
+'https://plantuml.com/class-diagram
+
+
+GeneratorSku1 --|> IGeneratorSKU
+GeneratorSku2 --|> IGeneratorSKU
+
+class GeneratorSku1 {
+CreateSKU(String designation)
+}
+class GeneratorSku2 {
+CreateSKU(String designation)
+}
+
+interface IGeneratorSKU {
+CreateSKU(String designation)
+}
+
+@enduml
